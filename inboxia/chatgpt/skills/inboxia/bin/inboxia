@@ -1,0 +1,28 @@
+#!/bin/sh
+# Starts inboxia with the binary for this platform. Claude Code puts the plugin's bin/ on PATH;
+# on Windows it runs this through Git Bash. Mail data and settings live in DATA_DIR, outside the plugin.
+set -e
+here=$(cd "$(dirname "$0")" && pwd)
+
+case $(uname -s) in
+Darwin) os=darwin ;;
+Linux) os=linux ;;
+MINGW* | MSYS* | CYGWIN*) os=windows ;;
+*) echo "inboxia: unsupported system $(uname -s)" >&2 && exit 1 ;;
+esac
+case $(uname -m) in
+x86_64 | amd64) arch=amd64 ;;
+arm64 | aarch64) arch=arm64 ;;
+*) echo "inboxia: unsupported machine $(uname -m)" >&2 && exit 1 ;;
+esac
+bin="$here/inboxia-$os-$arch"
+[ "$os" = windows ] && bin="$bin.exe"
+
+if [ "$os" = windows ]; then
+	export DATA_DIR="${DATA_DIR:-$APPDATA/inboxia}"
+else
+	export DATA_DIR="${DATA_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/inboxia}"
+fi
+export PORT="${PORT:-4747}"
+export APP_URL="${APP_URL:-http://localhost:$PORT}"
+exec "$bin" "$@"

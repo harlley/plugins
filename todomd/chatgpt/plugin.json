@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "todomd",
+  "version": "1.0.0-rc.3",
+  "description": "Open this project's TODO.md board beside the chat and work on its tasks in isolated Git worktrees.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/todomd",
+  "license": "MIT"
+}

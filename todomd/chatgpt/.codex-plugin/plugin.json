@@ -1,0 +1,30 @@
+{
+  "name": "todomd",
+  "version": "1.0.0-rc.3",
+  "description": "Open this project's TODO.md board beside the chat and work on its tasks in isolated Git worktrees.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/todomd",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "todo.md",
+    "shortDescription": "Your TODO.md board beside the chat",
+    "longDescription": "Open this project's TODO.md task board in the in-app browser beside the chat, or the terminal board in a pane next to it. Dispatch a task into its own Git worktree, then discard or clean that worktree.",
+    "developerName": "Harlley Oliveira",
+    "category": "Productivity",
+    "capabilities": [
+      "Open the task board",
+      "Open the terminal board",
+      "Work on a task in its own worktree"
+    ],
+    "websiteURL": "https://harlley.dev/todomd",
+    "defaultPrompt": [
+      "Open the board.",
+      "Open the terminal board."
+    ]
+  }
+}

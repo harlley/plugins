@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "duet-sql": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/server/duet-sql",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

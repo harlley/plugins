@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fluencylog": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/server/fluencylog"
+    }
+  }
+}

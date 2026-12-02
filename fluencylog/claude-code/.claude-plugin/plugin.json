@@ -1,0 +1,12 @@
+{
+  "name": "fluencylog",
+  "version": "0.5.2",
+  "description": "English fluency coaching while you work: on request, it corrects the English you write in the chat, logs your mistakes and vocabulary on your Mac, and reviews your progress.",
+  "author": {
+    "name": "fluencylog",
+    "url": "https://fluencylog.com"
+  },
+  "homepage": "https://fluencylog.com",
+  "license": "LicenseRef-fluencylog",
+  "types": "./types/index.d.ts"
+}

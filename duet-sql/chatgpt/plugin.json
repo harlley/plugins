@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "duet-sql",
+  "version": "0.3.0",
+  "description": "Run read-only SQL on PostgreSQL and SQLite while a live panel shows every query, the database that answered and the full result.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/duet-sql",
+  "license": "MIT"
+}

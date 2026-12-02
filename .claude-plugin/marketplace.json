@@ -1,0 +1,42 @@
+{
+  "name": "harlley",
+  "owner": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "description": "Plugins by Harlley Oliveira that put your tools beside the chat.",
+  "plugins": [
+    {
+      "name": "duet-sql",
+      "source": "./duet-sql/claude-code",
+      "description": "Run read-only SQL on PostgreSQL and SQLite while a live panel shows every query, the database that answered and the full result.",
+      "version": "0.3.0",
+      "homepage": "https://harlley.dev/duet-sql",
+      "category": "Developer Tools"
+    },
+    {
+      "name": "fluencylog",
+      "source": "./fluencylog/claude-code",
+      "description": "English fluency coaching while you work: on request, it corrects the English you write in the chat, logs your mistakes and vocabulary on your Mac, and reviews your progress.",
+      "version": "0.5.2",
+      "homepage": "https://fluencylog.com",
+      "category": "Education"
+    },
+    {
+      "name": "inboxia",
+      "source": "./inboxia/claude-code",
+      "description": "Your Gmail inbox, one week at a time, worked through inboxia's own UI while you watch.",
+      "version": "0.1.0",
+      "homepage": "https://harlley.dev/inboxia",
+      "category": "Productivity"
+    },
+    {
+      "name": "todomd",
+      "source": "./todomd/claude-code",
+      "description": "Open this project's TODO.md board beside the chat and work on its tasks in isolated Git worktrees.",
+      "version": "1.0.0-rc.3",
+      "homepage": "https://harlley.dev/todomd",
+      "category": "Productivity"
+    }
+  ]
+}

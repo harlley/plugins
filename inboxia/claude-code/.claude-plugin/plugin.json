@@ -1,0 +1,11 @@
+{
+  "name": "inboxia",
+  "version": "0.1.0",
+  "description": "Your Gmail inbox, one week at a time, worked through inboxia's own UI while you watch.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/inboxia",
+  "license": "MIT"
+}

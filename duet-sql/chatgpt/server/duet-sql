@@ -1,0 +1,25 @@
+#!/bin/sh
+# Run the duet-sql binary built for this machine. The plugin ships one binary
+# per supported platform and starts them all through this launcher.
+set -eu
+
+case "$(uname -s)" in
+  Darwin) os=darwin ;;
+  Linux) os=linux ;;
+  MINGW* | MSYS* | CYGWIN*) os=windows ;;
+  *) echo "duet-sql does not run on $(uname -s)" >&2; exit 1 ;;
+esac
+case "$(uname -m)" in
+  x86_64 | amd64) arch=amd64 ;;
+  arm64 | aarch64) arch=arm64 ;;
+  *) echo "duet-sql does not run on $(uname -m) processors" >&2; exit 1 ;;
+esac
+
+dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+bin="$dir/bin/duet-sql-$os-$arch"
+if [ "$os" = windows ]; then bin="$bin.exe"; fi
+if [ ! -f "$bin" ]; then
+  echo "duet-sql has no build for $os/$arch; it runs on darwin/amd64, darwin/arm64, linux/amd64, linux/arm64, windows/amd64, windows/arm64" >&2
+  exit 1
+fi
+exec "$bin" "$@"

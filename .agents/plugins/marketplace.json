@@ -1,0 +1,56 @@
+{
+  "name": "harlley",
+  "interface": {
+    "displayName": "Harlley Oliveira"
+  },
+  "plugins": [
+    {
+      "name": "duet-sql",
+      "source": {
+        "source": "local",
+        "path": "./duet-sql/chatgpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "fluencylog",
+      "source": {
+        "source": "local",
+        "path": "./fluencylog/chatgpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    },
+    {
+      "name": "inboxia",
+      "source": {
+        "source": "local",
+        "path": "./inboxia/chatgpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "todomd",
+      "source": {
+        "source": "local",
+        "path": "./todomd/chatgpt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

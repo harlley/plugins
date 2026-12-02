@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "inboxia",
+  "version": "0.1.0",
+  "description": "Your Gmail inbox, one week at a time, worked through inboxia's own UI while you watch.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/inboxia",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "inboxia",
+        "shortDescription": "Your Gmail inbox, one week at a time, worked through inboxia's own UI while you watch.",
+        "developerName": "Harlley Oliveira",
+        "category": "Productivity",
+        "websiteURL": "https://harlley.dev/inboxia"
+      }
+    }
+  }
+}

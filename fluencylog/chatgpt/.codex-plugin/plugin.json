@@ -1,0 +1,30 @@
+{
+  "name": "fluencylog",
+  "version": "0.5.2",
+  "description": "English fluency coaching while you work: on request, it corrects the English you write in the chat, logs your mistakes and vocabulary on your Mac, and reviews your progress.",
+  "author": {
+    "name": "fluencylog",
+    "url": "https://fluencylog.com"
+  },
+  "homepage": "https://fluencylog.com",
+  "license": "LicenseRef-fluencylog",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "fluencylog",
+    "shortDescription": "English coaching while you work",
+    "longDescription": "Ask the chat to start fluencylog coaching and keep working in English. It corrects your messages with short tips, logs your mistakes, correct usage and new vocabulary in a database on your Mac, and summarizes your progress when you ask. Runs on macOS; data never leaves your machine.",
+    "developerName": "fluencylog",
+    "category": "Education",
+    "capabilities": [
+      "Coach the English you write",
+      "Log mistakes and vocabulary",
+      "Review your progress"
+    ],
+    "websiteURL": "https://fluencylog.com",
+    "defaultPrompt": [
+      "Start fluencylog coaching.",
+      "What mistakes did I make this week?"
+    ]
+  }
+}

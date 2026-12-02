@@ -1,0 +1,29 @@
+{
+  "name": "duet-sql",
+  "version": "0.3.0",
+  "description": "Run read-only SQL on PostgreSQL and SQLite while a live panel shows every query, the database that answered and the full result.",
+  "author": {
+    "name": "Harlley Oliveira",
+    "url": "https://harlley.dev"
+  },
+  "homepage": "https://harlley.dev/duet-sql",
+  "license": "MIT",
+  "mcpServers": "./mcp.json",
+  "interface": {
+    "displayName": "duet-sql",
+    "shortDescription": "Watch every SQL query the chat runs",
+    "longDescription": "Run read-only SQL on PostgreSQL and SQLite from the chat while a live panel on your machine shows each query: why it ran, the database that answered, the SQL and the full result grid. Connection URLs stay in your system keychain, out of the chat's reach.",
+    "developerName": "Harlley Oliveira",
+    "category": "Developer Tools",
+    "capabilities": [
+      "List your database connections",
+      "Run read-only SQL",
+      "Show each query in a live panel"
+    ],
+    "websiteURL": "https://harlley.dev/duet-sql",
+    "defaultPrompt": [
+      "List my database connections.",
+      "Which tables does my local database have?"
+    ]
+  }
+}

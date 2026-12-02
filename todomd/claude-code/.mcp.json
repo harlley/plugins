@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "todomd": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/server/todomd",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
